@@ -1,4 +1,5 @@
 .button {
+    width: 137px;
     height: 30px;
     border-radius: 3px;
     padding: 5px 24px;
@@ -57,7 +58,6 @@
 
 .default:active {
     background: #0059B2;
-
 }
 
 .secondary:active {
