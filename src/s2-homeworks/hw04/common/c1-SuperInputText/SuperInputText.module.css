@@ -1,20 +1,46 @@
 .input:focus {
+    outline: none;
+
+
 }
 
 .input {
+
+    width: 372px;
+    height: 36px;
+    border: 1px solid #D1D1D1;
+    border-radius: 5px;
 }
 
 .inputWrapper {
+    position: relative;
 }
 
 .superInput {
+    top: 257px;
+    left: 70px;
+
 }
 
 .errorInput {
+    border: 1px solid #CC1439;
 }
 
 .errorInput:focus {
+    outline: none;
+    border: 1px solid #CC1439;
+
 }
 
 .error {
+    width: 25px;
+    height: 12px;
+    font-family: Montserrat, sans-serif;
+    font-weight: 400;
+    font-size: 10px;
+    line-height: 100%;
+    color: #CC1439;
+    position: absolute;
+    left: 0px;
+    top: -17px
 }
